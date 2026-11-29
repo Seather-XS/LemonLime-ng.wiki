@@ -1,6 +1,4 @@
-# LemonLime-ng 用户手册
-
-<img src="https://raw.githubusercontent.com/wiki/Seather-XS/LemonLime-ng/images/icon.png" align="right" width="96" />
+![](https://raw.githubusercontent.com/wiki/Seather-XS/LemonLime-ng/images/icon.png)
 
 [Project LemonLime](https://github.com/Project-LemonLime/Project_LemonLime) 的一个分支，面向 gengen 风格的比赛：在原有评测能力之上，补齐了**赛区**、**题面**与**一键打包**，并把比赛组织成“比赛 → 比赛日”的结构。
 
